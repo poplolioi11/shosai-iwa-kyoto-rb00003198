@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "松齋醫話（1852 年京都大學藏刊本）轉錄 / Shōsai iwa: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/shosai-iwa-kyoto-rb00003198",
+  "url": "https://github.com/poplolioi11/shosai-iwa-kyoto-rb00003198",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "Historical Case Records",
+    "歷史病例",
+    "Patient Care",
+    "病人照護",
+    "House Calls",
+    "出診",
+    "Medical Ethics",
+    "醫療倫理",
+    "Medical Fees",
+    "診金",
+    "Poverty and Health",
+    "貧窮與照護",
+    "Edo Period",
+    "江戶時代",
+    "Classical Japanese",
+    "古典日語",
+    "Katakana",
+    "片假名",
+    "Furigana",
+    "旁訓",
+    "IIIF",
+    "TEI XML",
+    "松齋醫話",
+    "松斎医話",
+    "天野由順",
+    "Amano Shōsai",
+    "Shōsai iwa"
+  ],
+  "doi": "10.5281/zenodo.24765637"
+}
